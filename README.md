@@ -5,7 +5,6 @@
 
 <h3 align="left">Conéctate conmigo:</h3>
 <p align="left">
-<a href="https://www.youtube.com/c/@themakerpc" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/youtube.svg"
 </p>
 
 <h3 align="left">Idiomas y herramientas:</h3>
